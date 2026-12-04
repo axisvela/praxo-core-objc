@@ -58,7 +58,7 @@ Runnable examples live under [`language/objc/examples`](language/objc/examples).
 | [event-sink](language/objc/examples/event-sink) | This example uses Objective-C Core sink composition to fan out events and filter the tool-only stream. |
 | [hitl](language/objc/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/objc/examples/identity-policy) | This example binds a trusted principal to policy decisions and rejects missing, role-mismatched, and tenant-mismatched actions. |
-| [kelivela](language/objc/examples/kelivela) | The Objective-C Core exposes `PXRKelivelaConfigCreate`, `PXRKelivelaOpen`, `PXRKelivelaAttach`, `PXRKelivelaRead`, `PXRKelivelaWrite`, `PXRKelivelaList`, `PXRKelivelaDelete`, `PXRKelivelaExecute`, `PXRKelivelaTools`, and `PXRKelivelaClose` in `language/objc/src/PraxoKelivela.h`. |
+| [kelivela](language/objc/examples/kelivela) | Standalone Objective-C example: `main.m` uses `PXRKelivelaConfigCreate`, `PXRKelivelaOpen`, and the five `fs.*` tool functions with an in-process transport. |
 | [live-model](language/objc/examples/live-model) | This example connects the Objective-C Core to an OpenAI-compatible endpoint through `PXROpenAIModelCreate`, registers a `get_time(zone)` tool with a small JSON Schema, and restricts the run to `get_time`. |
 | [mcp](language/objc/examples/mcp) | This example uses a caller-owned in-process transport with the Objective-C MCP client. |
 | [provider-fallback](language/objc/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary failure when both fail. |
