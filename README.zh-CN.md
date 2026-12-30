@@ -13,7 +13,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 构建 | See README/SETUP.md |
 | 当前源码版本 | `0.22.1` |
 | 注册表发布 | 未发布 |
-| 发布状态 | source tag and Release objc/v0.22.1 published; tagged CocoaPods lint passed (run 52714175408); CocoaPods Trunk not uploaded because COCOAPODS_TRUNK_TOKEN is not configured |
+| 发布状态 | source tag and Release objc/v0.22.1 published; tagged CocoaPods lint passed (run 52714175408); CocoaPods Trunk retired as a release target |
 | 规范源码标签 | [`objc/v0.22.1`](https://github.com/axisvela/praxo-core/tree/objc/v0.22.1) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |

@@ -11,7 +11,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Build | See README/SETUP.md |
 | Current version | `0.22.1` |
 | Registry publication | not published |
-| Publication status | source tag and Release objc/v0.22.1 published; tagged CocoaPods lint passed (run 52714175408); CocoaPods Trunk not uploaded because COCOAPODS_TRUNK_TOKEN is not configured |
+| Publication status | source tag and Release objc/v0.22.1 published; tagged CocoaPods lint passed (run 52714175408); CocoaPods Trunk retired as a release target |
 | Canonical source tag | [`objc/v0.22.1`](https://github.com/axisvela/praxo-core/tree/objc/v0.22.1) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
