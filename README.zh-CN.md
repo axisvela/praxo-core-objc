@@ -13,7 +13,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 构建 | See README/SETUP.md |
 | 当前源码版本 | `0.23.0` |
 | 注册表发布 | 未发布 |
-| 发布状态 | source tag objc/v0.23.0 pushed; tagged CocoaPods lint passed (run 53099975457); no objc/v0.23.0 GitHub Release created; CocoaPods Trunk retired as a release target |
+| 发布状态 | source tag objc/v0.23.0 with GitHub Release; tagged CocoaPods lint passed (run 53099975457); CocoaPods Trunk retired as a release target |
 | 规范源码标签 | [`objc/v0.23.0`](https://github.com/axisvela/praxo-core/tree/objc/v0.23.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
@@ -36,7 +36,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | MCP client | native | `PXRMcpClient`; stdio and `PXRHttpMcpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `PraxoHarmovela` |
 | OpenTelemetry sink | native (transport seam) | `PXROtelSink`, `PXROtelMetricsPayload`, `PXROtelMetricsSend`; caller supplies `PXROtelTransport` |
-| Subagent delegation | native (synchronous seam) | `PXRSubagentRun`; no asynchronous manager |
+| Subagent delegation | native (governed) | `PXRContract04DelegationManager` (`spec04.m` evidence) |
 | Retriever | native | `PXDocument`, `PXRetriever`, `PXRetrieveDocuments` |
 
 ## 示例与教程

@@ -11,7 +11,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Build | See README/SETUP.md |
 | Current version | `0.23.0` |
 | Registry publication | not published |
-| Publication status | source tag objc/v0.23.0 pushed; tagged CocoaPods lint passed (run 53099975457); no objc/v0.23.0 GitHub Release created; CocoaPods Trunk retired as a release target |
+| Publication status | source tag objc/v0.23.0 with GitHub Release; tagged CocoaPods lint passed (run 53099975457); CocoaPods Trunk retired as a release target |
 | Canonical source tag | [`objc/v0.23.0`](https://github.com/axisvela/praxo-core/tree/objc/v0.23.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.5.0` |
@@ -26,7 +26,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 - MCP client: native
 - Harmovela sink: native
 - OpenTelemetry sink: native (transport seam)
-- Subagent delegation: native (synchronous seam)
+- Subagent delegation: native (governed)
 - Retriever: native
 
 ## Quick start
@@ -43,7 +43,7 @@ No published package is available. Follow the source build instructions in [`lan
 | MCP client | native | `PXRMcpClient`; stdio and `PXRHttpMcpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `PraxoHarmovela` |
 | OpenTelemetry sink | native (transport seam) | `PXROtelSink`, `PXROtelMetricsPayload`, `PXROtelMetricsSend`; caller supplies `PXROtelTransport` |
-| Subagent delegation | native (synchronous seam) | `PXRSubagentRun`; no asynchronous manager |
+| Subagent delegation | native (governed) | `PXRContract04DelegationManager` (`spec04.m` evidence) |
 | Retriever | native | `PXDocument`, `PXRetriever`, `PXRetrieveDocuments` |
 
 ## Examples
